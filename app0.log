@@ -1,0 +1,266 @@
+May 28, 2025 11:47:32 PM edu.curtin.app.simulation.SimulationContext <init>
+INFO: SimulationContext initialized.
+May 28, 2025 11:47:33 PM edu.curtin.app.simulation.SimulationEngine <init>
+INFO: SimulationEngine initialized.
+May 28, 2025 11:47:33 PM edu.curtin.app.simulation.SimulationEngine runSimulation
+INFO: Simulation run initiated.
+May 28, 2025 11:47:33 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:34 PM edu.curtin.app.factory.SimulationEntityFactory createTown
+INFO: Factory created Town: Crumden with population 145
+May 28, 2025 11:47:34 PM edu.curtin.app.simulation.SimulationContext addTown
+INFO: Town 'Crumden' present in context and registered as observer.
+May 28, 2025 11:47:34 PM edu.curtin.app.factory.SimulationEntityFactory createTown
+INFO: Factory created Town: Torster with population 283
+May 28, 2025 11:47:34 PM edu.curtin.app.simulation.SimulationContext addTown
+INFO: Town 'Torster' present in context and registered as observer.
+May 28, 2025 11:47:34 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:35 PM edu.curtin.app.factory.SimulationEntityFactory createRailway
+INFO: Factory created Railway between: Torster and Crumden
+May 28, 2025 11:47:35 PM edu.curtin.app.simulation.SimulationContext addRailway
+INFO: Railway Crumden--Torster present in context and registered as observer.
+May 28, 2025 11:47:35 PM edu.curtin.app.model.Town setPopulation
+INFO: Town Crumden population changed from 145 to 164
+May 28, 2025 11:47:35 PM edu.curtin.app.input.MessageProcessor process
+INFO: Town Crumden population updated to 164 from message: "town-population Crumden 164"
+May 28, 2025 11:47:35 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:36 PM edu.curtin.app.input.MessageProcessor process
+WARNING: Unknown message type: "WFz0RvhhorHKR" in message: "WFz0RvhhorHKR Torster 9\fBc"
+May 28, 2025 11:47:37 PM edu.curtin.app.factory.SimulationEntityFactory createTown
+INFO: Factory created Town: Blockcastle with population 769
+May 28, 2025 11:47:37 PM edu.curtin.app.simulation.SimulationContext addTown
+INFO: Town 'Blockcastle' present in context and registered as observer.
+May 28, 2025 11:47:37 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:38 PM edu.curtin.app.model.Town setPopulation
+INFO: Town Blockcastle population changed from 769 to 778
+May 28, 2025 11:47:38 PM edu.curtin.app.input.MessageProcessor process
+INFO: Town Blockcastle population updated to 778 from message: "town-population Blockcastle 778"
+May 28, 2025 11:47:39 PM edu.curtin.app.input.MessageProcessor process
+WARNING: Railway Crumden--Torster is not an operational single track (current status: Under Construction (1 days left)). Cannot duplicate. Message: "railway-duplication Torster Crumden"
+May 28, 2025 11:47:39 PM edu.curtin.app.state.UnderConstructionState dailyUpdate
+INFO: Construction complete for railway Crumden-Torster. Transitioning to OperationalSingleTrackState.
+May 28, 2025 11:47:39 PM edu.curtin.app.model.Railway setState
+INFO: Railway Crumden-Torster changing state from UnderConstructionState (Under Construction (0 days left)) to OperationalSingleTrackState (Operational (Single Track))
+May 28, 2025 11:47:39 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:39 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:40 PM edu.curtin.app.factory.SimulationEntityFactory createTown
+INFO: Factory created Town: Water_Napmore with population 438
+May 28, 2025 11:47:40 PM edu.curtin.app.simulation.SimulationContext addTown
+INFO: Town 'Water_Napmore' present in context and registered as observer.
+May 28, 2025 11:47:40 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Torster to Crumden
+May 28, 2025 11:47:40 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:41 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:42 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Torster to Crumden
+May 28, 2025 11:47:43 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:44 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Torster to Crumden
+May 28, 2025 11:47:45 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:46 PM edu.curtin.app.factory.SimulationEntityFactory createRailway
+INFO: Factory created Railway between: Crumden and Blockcastle
+May 28, 2025 11:47:46 PM edu.curtin.app.simulation.SimulationContext addRailway
+INFO: Railway Blockcastle--Crumden present in context and registered as observer.
+May 28, 2025 11:47:46 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Torster to Crumden
+May 28, 2025 11:47:46 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:47 PM edu.curtin.app.factory.SimulationEntityFactory createRailway
+INFO: Factory created Railway between: Torster and Blockcastle
+May 28, 2025 11:47:47 PM edu.curtin.app.simulation.SimulationContext addRailway
+INFO: Railway Blockcastle--Torster present in context and registered as observer.
+May 28, 2025 11:47:47 PM edu.curtin.app.factory.SimulationEntityFactory createRailway
+INFO: Factory created Railway between: Blockcastle and Water_Napmore
+May 28, 2025 11:47:47 PM edu.curtin.app.simulation.SimulationContext addRailway
+INFO: Railway Blockcastle--Water_Napmore present in context and registered as observer.
+May 28, 2025 11:47:47 PM edu.curtin.app.input.MessageProcessor process
+WARNING: Railway Blockcastle--Crumden is not an operational single track (current status: Under Construction (4 days left)). Cannot duplicate. Message: "railway-duplication Blockcastle Crumden"
+May 28, 2025 11:47:47 PM edu.curtin.app.model.Town setPopulation
+INFO: Town Blockcastle population changed from 778 to 894
+May 28, 2025 11:47:47 PM edu.curtin.app.input.MessageProcessor process
+INFO: Town Blockcastle population updated to 894 from message: "town-population Blockcastle 894"
+May 28, 2025 11:47:47 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:47 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:48 PM edu.curtin.app.model.Town setPopulation
+INFO: Town Blockcastle population changed from 894 to 900
+May 28, 2025 11:47:48 PM edu.curtin.app.input.MessageProcessor process
+INFO: Town Blockcastle population updated to 900 from message: "town-population Blockcastle 900"
+May 28, 2025 11:47:48 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Torster to Crumden
+May 28, 2025 11:47:49 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:50 PM edu.curtin.app.state.UnderConstructionState dailyUpdate
+INFO: Construction complete for railway Blockcastle-Crumden. Transitioning to OperationalSingleTrackState.
+May 28, 2025 11:47:50 PM edu.curtin.app.model.Railway setState
+INFO: Railway Blockcastle-Crumden changing state from UnderConstructionState (Under Construction (0 days left)) to OperationalSingleTrackState (Operational (Single Track))
+May 28, 2025 11:47:50 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Crumden (Single Track): Transported 100 goods from Blockcastle to Crumden
+May 28, 2025 11:47:50 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Torster to Crumden
+May 28, 2025 11:47:50 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:51 PM edu.curtin.app.input.MessageProcessor process
+WARNING: Railway Blockcastle--Torster is not an operational single track (current status: Under Construction (1 days left)). Cannot duplicate. Message: "railway-duplication Blockcastle Torster"
+May 28, 2025 11:47:51 PM edu.curtin.app.model.Town setPopulation
+INFO: Town Blockcastle population changed from 900 to 817
+May 28, 2025 11:47:51 PM edu.curtin.app.input.MessageProcessor process
+INFO: Town Blockcastle population updated to 817 from message: "town-population Blockcastle 817"
+May 28, 2025 11:47:51 PM edu.curtin.app.state.UnderConstructionState dailyUpdate
+INFO: Construction complete for railway Blockcastle-Torster. Transitioning to OperationalSingleTrackState.
+May 28, 2025 11:47:51 PM edu.curtin.app.model.Railway setState
+INFO: Railway Blockcastle-Torster changing state from UnderConstructionState (Under Construction (0 days left)) to OperationalSingleTrackState (Operational (Single Track))
+May 28, 2025 11:47:51 PM edu.curtin.app.state.UnderConstructionState dailyUpdate
+INFO: Construction complete for railway Blockcastle-Water_Napmore. Transitioning to OperationalSingleTrackState.
+May 28, 2025 11:47:51 PM edu.curtin.app.model.Railway setState
+INFO: Railway Blockcastle-Water_Napmore changing state from UnderConstructionState (Under Construction (0 days left)) to OperationalSingleTrackState (Operational (Single Track))
+May 28, 2025 11:47:51 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Crumden (Single Track): Transported 100 goods from Crumden to Blockcastle
+May 28, 2025 11:47:51 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Torster (Single Track): Transported 100 goods from Blockcastle to Torster
+May 28, 2025 11:47:51 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:51 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Single Track): Transported 100 goods from Blockcastle to Water_Napmore
+May 28, 2025 11:47:51 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:52 PM edu.curtin.app.factory.SimulationEntityFactory createTown
+INFO: Factory created Town: Further_Broadbarrow with population 318
+May 28, 2025 11:47:52 PM edu.curtin.app.simulation.SimulationContext addTown
+INFO: Town 'Further_Broadbarrow' present in context and registered as observer.
+May 28, 2025 11:47:52 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Crumden (Single Track): Transported 100 goods from Blockcastle to Crumden
+May 28, 2025 11:47:52 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Torster (Single Track): Transported 100 goods from Torster to Blockcastle
+May 28, 2025 11:47:52 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Torster to Crumden
+May 28, 2025 11:47:52 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Single Track): Transported 100 goods from Water_Napmore to Blockcastle
+May 28, 2025 11:47:52 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:53 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Crumden (Single Track): Transported 100 goods from Crumden to Blockcastle
+May 28, 2025 11:47:53 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Torster (Single Track): Transported 100 goods from Blockcastle to Torster
+May 28, 2025 11:47:53 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:53 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Single Track): Transported 100 goods from Blockcastle to Water_Napmore
+May 28, 2025 11:47:54 PM edu.curtin.app.factory.SimulationEntityFactory createRailway
+INFO: Factory created Railway between: Water_Napmore and Crumden
+May 28, 2025 11:47:54 PM edu.curtin.app.simulation.SimulationContext addRailway
+INFO: Railway Crumden--Water_Napmore present in context and registered as observer.
+May 28, 2025 11:47:54 PM edu.curtin.app.model.Railway setState
+INFO: Railway Blockcastle-Water_Napmore changing state from OperationalSingleTrackState (Operational (Single Track)) to UpgradingToDualTrackState (Upgrading to Dual Track (5 days left), Single Track Operational)
+May 28, 2025 11:47:54 PM edu.curtin.app.model.Railway startDuplication
+INFO: Railway Blockcastle-Water_Napmore duplication process initiated.
+May 28, 2025 11:47:54 PM edu.curtin.app.input.MessageProcessor process
+INFO: Railway duplication process started for link Blockcastle--Water_Napmore from message: "railway-duplication Blockcastle Water_Napmore"
+May 28, 2025 11:47:54 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Crumden (Single Track): Transported 100 goods from Blockcastle to Crumden
+May 28, 2025 11:47:54 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Torster (Single Track): Transported 100 goods from Torster to Blockcastle
+May 28, 2025 11:47:54 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Torster to Crumden
+May 28, 2025 11:47:54 PM edu.curtin.app.state.UpgradingToDualTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Upgrading - Single Track Mode): Transported 100 goods from Water_Napmore to Blockcastle
+May 28, 2025 11:47:54 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:55 PM edu.curtin.app.model.Town setPopulation
+INFO: Town Torster population changed from 283 to 322
+May 28, 2025 11:47:55 PM edu.curtin.app.input.MessageProcessor process
+INFO: Town Torster population updated to 322 from message: "town-population Torster 322"
+May 28, 2025 11:47:55 PM edu.curtin.app.input.MessageProcessor process
+WARNING: Railway Crumden--Water_Napmore is not an operational single track (current status: Under Construction (4 days left)). Cannot duplicate. Message: "railway-duplication Crumden Water_Napmore"
+May 28, 2025 11:47:55 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Crumden (Single Track): Transported 100 goods from Crumden to Blockcastle
+May 28, 2025 11:47:55 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Torster (Single Track): Transported 100 goods from Blockcastle to Torster
+May 28, 2025 11:47:55 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:55 PM edu.curtin.app.state.UpgradingToDualTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Upgrading - Single Track Mode): Transported 100 goods from Blockcastle to Water_Napmore
+May 28, 2025 11:47:56 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Crumden (Single Track): Transported 100 goods from Blockcastle to Crumden
+May 28, 2025 11:47:56 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Torster (Single Track): Transported 100 goods from Torster to Blockcastle
+May 28, 2025 11:47:56 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Torster to Crumden
+May 28, 2025 11:47:56 PM edu.curtin.app.state.UpgradingToDualTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Upgrading - Single Track Mode): Transported 100 goods from Water_Napmore to Blockcastle
+May 28, 2025 11:47:57 PM edu.curtin.app.model.Town setPopulation
+INFO: Town Further_Broadbarrow population changed from 318 to 328
+May 28, 2025 11:47:57 PM edu.curtin.app.input.MessageProcessor process
+INFO: Town Further_Broadbarrow population updated to 328 from message: "town-population Further_Broadbarrow 328"
+May 28, 2025 11:47:57 PM edu.curtin.app.factory.SimulationEntityFactory createRailway
+INFO: Factory created Railway between: Water_Napmore and Torster
+May 28, 2025 11:47:57 PM edu.curtin.app.simulation.SimulationContext addRailway
+INFO: Railway Torster--Water_Napmore present in context and registered as observer.
+May 28, 2025 11:47:57 PM edu.curtin.app.model.Town setPopulation
+INFO: Town Blockcastle population changed from 817 to 978
+May 28, 2025 11:47:57 PM edu.curtin.app.input.MessageProcessor process
+INFO: Town Blockcastle population updated to 978 from message: "town-population Blockcastle 978"
+May 28, 2025 11:47:57 PM edu.curtin.app.factory.SimulationEntityFactory createRailway
+INFO: Factory created Railway between: Further_Broadbarrow and Blockcastle
+May 28, 2025 11:47:57 PM edu.curtin.app.simulation.SimulationContext addRailway
+INFO: Railway Blockcastle--Further_Broadbarrow present in context and registered as observer.
+May 28, 2025 11:47:57 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Crumden (Single Track): Transported 100 goods from Crumden to Blockcastle
+May 28, 2025 11:47:57 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Torster (Single Track): Transported 100 goods from Blockcastle to Torster
+May 28, 2025 11:47:57 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:57 PM edu.curtin.app.state.UpgradingToDualTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Upgrading - Single Track Mode): Transported 100 goods from Blockcastle to Water_Napmore
+May 28, 2025 11:47:57 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:58 PM edu.curtin.app.state.UpgradingToDualTrackState dailyUpdate
+INFO: Upgrade to dual track complete for railway Blockcastle-Water_Napmore. Transitioning to OperationalDualTrackState.
+May 28, 2025 11:47:58 PM edu.curtin.app.model.Railway setState
+INFO: Railway Blockcastle-Water_Napmore changing state from UpgradingToDualTrackState (Upgrading to Dual Track (0 days left), Single Track Operational) to OperationalDualTrackState (Operational (Dual Track))
+May 28, 2025 11:47:58 PM edu.curtin.app.state.UnderConstructionState dailyUpdate
+INFO: Construction complete for railway Crumden-Water_Napmore. Transitioning to OperationalSingleTrackState.
+May 28, 2025 11:47:58 PM edu.curtin.app.model.Railway setState
+INFO: Railway Crumden-Water_Napmore changing state from UnderConstructionState (Under Construction (0 days left)) to OperationalSingleTrackState (Operational (Single Track))
+May 28, 2025 11:47:58 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Crumden (Single Track): Transported 100 goods from Blockcastle to Crumden
+May 28, 2025 11:47:58 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Water_Napmore (Single Track): Transported 100 goods from Crumden to Water_Napmore
+May 28, 2025 11:47:58 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Torster (Single Track): Transported 100 goods from Torster to Blockcastle
+May 28, 2025 11:47:58 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Torster to Crumden
+May 28, 2025 11:47:58 PM edu.curtin.app.state.OperationalDualTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Dual Track): Transported 100 goods from Blockcastle to Water_Napmore
+May 28, 2025 11:47:58 PM edu.curtin.app.state.OperationalDualTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Dual Track): Transported 100 goods from Water_Napmore to Blockcastle
+May 28, 2025 11:47:58 PM edu.curtin.app.ui.DotFileGenerator generateAndWriteDotFileIfNeeded
+INFO: Network structure changed or first run, writing simoutput.dot
+May 28, 2025 11:47:59 PM edu.curtin.app.model.Town setPopulation
+INFO: Town Crumden population changed from 164 to 175
+May 28, 2025 11:47:59 PM edu.curtin.app.input.MessageProcessor process
+INFO: Town Crumden population updated to 175 from message: "town-population Crumden 175"
+May 28, 2025 11:47:59 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Crumden (Single Track): Transported 100 goods from Crumden to Blockcastle
+May 28, 2025 11:47:59 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Water_Napmore (Single Track): Transported 100 goods from Water_Napmore to Crumden
+May 28, 2025 11:47:59 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Blockcastle-Torster (Single Track): Transported 100 goods from Blockcastle to Torster
+May 28, 2025 11:47:59 PM edu.curtin.app.state.OperationalSingleTrackState attemptTransport
+INFO: Railway Crumden-Torster (Single Track): Transported 100 goods from Crumden to Torster
+May 28, 2025 11:47:59 PM edu.curtin.app.state.OperationalDualTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Dual Track): Transported 100 goods from Blockcastle to Water_Napmore
+May 28, 2025 11:47:59 PM edu.curtin.app.state.OperationalDualTrackState attemptTransport
+INFO: Railway Blockcastle-Water_Napmore (Dual Track): Transported 100 goods from Water_Napmore to Blockcastle
+May 28, 2025 11:48:00 PM edu.curtin.app.simulation.SimulationEngine runSimulation
+INFO: Simulation run finished due to user input. Total full days processed: 27

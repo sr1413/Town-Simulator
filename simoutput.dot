@@ -1,0 +1,15 @@
+graph TownsNetwork {
+    "Blockcastle";
+    "Crumden";
+    "Further_Broadbarrow";
+    "Torster";
+    "Water_Napmore";
+
+Blockcastle -- Crumden;
+Blockcastle -- Further_Broadbarrow [style="dashed"];
+Blockcastle -- Torster;
+Blockcastle -- Water_Napmore [color="black:black"];
+Crumden -- Torster;
+Crumden -- Water_Napmore;
+Torster -- Water_Napmore [style="dashed"];
+}
